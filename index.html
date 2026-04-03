@@ -9,13 +9,13 @@
         body {
             margin: 0;
             font-family: Arial, sans-serif;
-            background: #0f172a;
+            background: linear-gradient(135deg, #0f172a, #020617);
             color: white;
         }
 
         header {
             text-align: center;
-            padding: 60px 20px;
+            padding: 100px 20px;
         }
 
         h1 {
@@ -37,6 +37,10 @@
             border-radius: 8px;
         }
 
+        .btn:hover {
+            background: #2563eb;
+        }
+
         .section {
             padding: 50px 20px;
             max-width: 1000px;
@@ -53,6 +57,46 @@
             background: #1e293b;
             padding: 20px;
             border-radius: 12px;
+            transition: 0.3s;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card a {
+            display: inline-block;
+            margin-top: 10px;
+            padding: 8px 16px;
+            background: #3b82f6;
+            color: white;
+            text-decoration: none;
+            border-radius: 6px;
+            font-size: 14px;
+        }
+
+        .card a:hover {
+            background: #2563eb;
+        }
+        h2 {
+            margin-bottom: 20px;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+        .fade-in {
+            opacity: 0;
+            transform: translateY(20px);
+            animation: fadeIn 1s ease forwards;
+        }
+
+        @keyframes fadeIn {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
         }
 
         footer {
@@ -67,37 +111,68 @@
 
 <header>
     <h1>Cześć, jestem Adek 👋</h1>
-    <p>Junior Python Developer w trakcie budowy</p>
+    <p>Tworzę aplikacje w Pythonie i buduję swoje pierwsze projekty komercyjne</p>
     <a href="#projekty" class="btn">Zobacz projekty</a>
 </header>
 
-<section class="section" id="projekty">
+<section class="section fade-in" id="projekty">
     <h2>Moje projekty</h2>
 
     <div class="projects">
         <div class="card">
-            <h3>Projekt 1</h3>
-            <p>Opis projektu (np. aplikacja w Pythonie)</p>
+            <h3>EventSpace</h3>
+            <p>
+                Zarządzanie wydarzeniami: tworzenie eventów, użytkowników i rezerwacje.
+            </p>
+            <p><strong>Technologie:</strong> Python, Django </p>
+            <a href="https://github.com/AFalkowski1/Event_Space">Zobacz kod</a>
         </div>
 
         <div class="card">
-            <h3>Projekt 2</h3>
-            <p>Strona WordPress dla studia fryzjerskiego</p>
+            <h3>Minibooking</h3>
+            <p>
+                System rezerwacji noclegów z podglądem terminów i zarządzaniem ofertami.
+            </p>
+            <p><strong>Technologie:</strong> Python, Django </p>
+            <a href="https://github.com/AFalkowski1/System_Rezerwacji_Projekt_Zespo-owy">Zobacz kod</a>
         </div>
 
         <div class="card">
-            <h3>Projekt 3</h3>
-            <p>Coś jeszcze (dodasz później)</p>
+            <h3>Taxify</h3>
+            <p>
+                Obliczanie wynagrodzenia netto i porównanie form opodatkowania w Polsce.
+            </p>
+            <p><strong>Technologie:</strong> Python </p>
+            <a href="https://github.com/AFalkowski1/polish-tax-calculator">Zobacz kod</a>
         </div>
     </div>
 </section>
 
-<section class="section">
+<section class="section fade-in">
+    <h2>Umiejętności</h2>
+
+    <div class="projects">
+        <div class="card">Python</div>
+        <div class="card">HTML</div>
+        <div class="card">CSS</div>
+        <div class="card">Git</div>
+    </div>
+</section>
+
+<section class="section fade-in">
     <h2>O mnie</h2>
     <p>
         Jestem studentem informatyki i rozwijam się w kierunku Python developera.
         Tworzę projekty, uczę się codziennie i buduję swoje portfolio.
     </p>
+</section>
+
+<section class="section fade-in">
+    <h2>Kontakt</h2>
+    <p>Masz projekt albo ofertę pracy? Odezwij się 👇</p>
+
+    <p>Email: adamfala501@wp.pl</p>
+    <p>GitHub: <a href="https://github.com/AFalkowski1">github.com/AFalkowski1</a></p>
 </section>
 
 <footer>
